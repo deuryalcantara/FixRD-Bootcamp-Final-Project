@@ -22,3 +22,13 @@ export interface SRequest extends Document {
   date: Date;
   status: "pending" | "accepted" | "completed" | "cancelled";
 }
+
+export interface IReview extends Document {
+    requestId: string; 
+    technicianId: string; 
+    clientId: string; 
+    rating: number; 
+    comment: string; 
+    createdAt: Date;
+    updatedAt: Date;
+}
